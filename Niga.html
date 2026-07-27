@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nigeria History Vault - Extended</title>
+  <style>
+    body { 
+      background: #0a0a0a; 
+      color: white; 
+      font-family: 'Segoe UI', Arial;
+      margin: 0;
+      padding: 0;
+    }
+    .box {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      border: 1px solid #00ff88;
+      margin: 40px auto;
+    }
+    .history {
+      width: 92%;
+      max-width: 900px;
+      margin: 20px auto;
+      background: #111;
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #333;
+      text-align: left;
+      line-height: 1.9;
+      font-size: 16px;
+    }
+    h1 { color: #00ff88; text-align: center; font-size: 28px; }
+    h2 { color: #00ff88; border-bottom: 1px solid #333; padding-bottom: 8px; }
+    h3 { color: #ffaa00; }
+    input, button {
+      width: 90%;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background: #00ff88;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #00cc6a; }
+    #logoutBtn { background: #ff4444; color: white; }
+    #logoutBtn:hover { background: #cc0000; }
+    .toc { background: #0d0d0d; padding: 15px; border-radius: 10px; margin-bottom: 20px; }
+    .toc a { color: #00ff88; text-decoration: none; display: block; padding: 4px 0; } /* FIXED: added closing } */
+    
+    .author {  /* FIXED: changed from p2 to .author */
+      color: #00ccff;
+      font-family: Georgia;
+      display: block;
+      text-align: center;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box" id="setupBox" style="display:none;">
+  <h2>Welcome! Set Your Password</h2>
+  <p>This will unlock 9000+ Years of Nigeria's History</p>
+  <input id="newPass1" type="password" placeholder="Create Password">
+  <input id="newPass2" type="password" placeholder="Confirm Password">
+  <button onclick="setPassword()">Save Password</button>
+  <p id="msg1" style="color: #ffaa00;"></p>
+</div>
+
+<div class="box" id="loginBox" style="display:none;">
+  <h2>🔒 Login</h2>
+  <input id="loginPass" type="password" placeholder="Enter Password">
+  <button onclick="login()">Enter Site</button>
+  <button id="logoutBtn" onclick="changePassword()">Change Password</button>
+  <p id="msg2" style="color: #ff4444;"></p>
+</div>
+
+<div id="homeBox" style="display:none;">
+  <div class="box">
+    <h2>✅ Access Granted to the Vault</h2>
+    <button id="logoutBtn" onclick="logout()">Logout</button>
+  </div>
+
+  <div class="history">
+    <h1>The Complete History of Nigeria: 9000 BC to 2026 🇳🇬</h1>
+    <p class="author">By DAN UMAR ABDUL AKEEM</p>  <!-- FIXED -->
+    <p class="author">A story that unites all</p>  <!-- FIXED -->
+    
+    <div class="toc">
+      <h3>Table of Contents</h3>
+      <a href="#s1">1. Stone Age & Early Humans: 9000 BC</a>
+      <a href="#s2">2. Nok Culture: 1000 BC</a>
+      <a href="#s3">3. Kanem-Bornu & Sao Empires</a>
+      <a href="#s4">4. Hausa Kingdoms & Trans-Saharan Trade</a>
+      <a href="#s5">5. Yoruba: Ife & Oyo Empire</a>
+      <a href="#s6">6. Benin Kingdom & Bronze Art</a>
+      <a href="#s7">7. Igbo: Nri Kingdom & Arochukwu</a>
+      <a href="#s8">8. Slave Trade & European Contact: 1500s</a>
+      <a href="#s9">9. British Colonization: 1861-1914</a>
+      <a href="#s10">10. Nationalism & Independence: 1960</a>
+      <a href="#s11">11. First Republic & Coups: 1960-1966</a>
+      <a href="#s12">12. Nigerian Civil War: 1967-1970</a>
+      <a href="#s13">13. Oil Boom & Military Era: 1970-1999</a>
+      <a href="#s14">14. 4th Republic & Democracy: 1999-2026</a>
+      <a href="#s15">15. Culture, Economy & Future</a>
+    </div>
+
+    <h2 id="s1">1. Stone Age & Early Humans: 9000 BC</h2>
+    <p>Archaeological evidence from Iwo Eleru and Afikpo show humans lived in Nigeria over 11,000 years ago. They were hunter-gatherers. By 4000 BC people started farming yams, millet, and sorghum. Pottery from this era is some of the oldest in West Africa. The climate was wetter, so the Sahara was grassland and people migrated south into what is now Nigeria.</p>
+
+    <h2 id="s2">2. Nok Culture: 1000 BC - 300 AD</h2>
+    <p>The Nok people in present-day Kaduna and Plateau State were the first in West Africa to produce life-size terracotta sculptures and to smelt iron. Around 900 BC they had iron tools for farming and weapons. Nok art shows detailed hairstyles, jewelry, and animals. They traded with North Africa. Their civilization collapsed around 300 AD for unknown reasons, but their descendants influenced later cultures.</p>
+
+    <h2 id="s3">3. Kanem-Bornu & Sao Empires: 700 - 1900 AD</h2>
+    <p>Around Lake Chad, the Sao people built walled cities by 500 BC. From them came the Kanem Empire in the 8th century. It became Kanem-Bornu and lasted 1000 years, one of Africa's longest empires. They adopted Islam in the 11th century under King Mai Dunama. They controlled trade in salt, slaves, and cloth across the Sahara. Mai Idris Alooma in the 1500s built a strong army with guns and fought the Hausa states.</p>
+
+    <h2 id="s4">4. Hausa Kingdoms & Trans-Saharan Trade: 900 - 1800</h2>
+    <p>The 7 Hausa States: Daura, Kano, Zaria, Katsina, Gobir, Rano, and Biram. Kano became the richest due to leather and cloth trade. They had massive city walls 14km long. In 1804, Islamic scholar Usman dan Fodio led the Fulani Jihad and overthrew the Hausa kings, creating the Sokoto Caliphate, the biggest state in West Africa at the time. Sultan Bello and Waziri Gidado built schools and courts.</p>
+
+    <h2 id="s5">5. Yoruba: Ife & Oyo Empire: 1000 - 1893</h2>
+    <p>Ile-Ife is considered the spiritual home of the Yoruba. King Oduduwa founded many Yoruba towns. Ife artists made naturalistic bronze and terracotta heads in the 12th century. The Oyo Empire later became a military power. Alaafin Oranmiyan founded Oyo. At its peak under Alaafin Ajagbo, Oyo controlled trade from the coast to the Niger. The Bashorun was like a prime minister who could check the king's power. Oyo collapsed after civil wars in the 1800s.</p>
+
+    <h2 id="s6">6. Benin Kingdom & Bronze Art: 1180 - 1897</h2>
+    <p>The Oba of Benin ruled a highly centralized kingdom. Benin City had wide roads and walls bigger than Great Zimbabwe. They were famous for bronze plaques that showed the history of the kings. Oba Ewuare expanded the empire in the 1400s. They traded pepper and ivory with the Portuguese. In 1897, the British burned Benin City and took the bronzes to Europe. Many are still in British museums today.</p>
+
+    <h2 id="s7">7. Igbo: Nri Kingdom & Arochukwu: 900 - 1900</h2>
+    <p>The Nri Kingdom was a theocratic state. The Eze Nri was a spiritual king who forbade human sacrifice and slavery. They influenced Igbo culture for 1000 years. In the southeast, Arochukwu developed the famous Ibini Ukpabi oracle. The Aro traders set up networks across Igboland. They were involved in the slave trade and palm oil trade. Igbo society was mostly decentralized with village assemblies and title societies like Ozo.</p>
+
+    <h2 id="s8">8. Slave Trade & European Contact: 1500s - 1807</h2>
+    <p>Portuguese arrived in Lagos in 1472. They traded guns for slaves and palm oil. Calabar, Bonny, and Lagos became major slave ports. Over 3 million people were taken from the Bight of Biafra. Britain abolished the slave trade in 1807 and started "legitimate trade" in palm oil. Missionaries and traders followed. This opened Nigeria to European influence.</p>
+
+    <h2 id="s9">9. British Colonization: 1861 - 1960</h2>
+    <p>Britain annexed Lagos in 1861. They used treaties and force to take other areas. In 1900 they created Northern and Southern Protectorates. Lord Frederick Lugard amalgamated them in 1914 for easier administration. The British introduced railways, telegraphs, and English schools. But they used "Indirect Rule" through traditional rulers. This caused resistance: Aba Women's War 1929, Adubi War 1918, and Ekumeku resistance in Igboland. Political parties formed: NNDP 1923, NCNC 1944, Action Group 1951, NPC 1951.</p>
+
+    <h2 id="s10">10. Nationalism & Independence: October 1, 1960</h2>
+    <p>Leaders like Nnamdi Azikiwe "Zik", Obafemi Awolowo, and Abubakar Tafawa Balewa pushed for self-rule. The 1957 and 1959 elections led to independence. On Oct 1, 1960, the Union Jack was lowered and Nigeria's green-white-green flag was raised. Balewa became Prime Minister. In 1963 Nigeria became a Republic with Azikiwe as President. Regionalism was strong: North, West, and East.</p>
+
+    <h2 id="s11">11. First Republic & Military Coups: 1960 - 1966</h2>
+    <p>The First Republic was unstable. Census problems, election rigging, and regional rivalry. On Jan 15, 1966, young army officers led by Major Nzeogwu killed Balewa, Ahmadu Bello, and Akintola. Major General Ironsi took over but was killed 6 months later in a counter-coup. Lt. Col Yakubu Gowon became Head of State at age 32.</p>
+
+    <h2 id="s12">12. Nigerian Civil War: 1967 - 1970</h2>
+    <p>Eastern Region under Lt. Col Ojukwu declared independence as "Republic of Biafra" on May 30, 1967. Causes: ethnic tension, anti-Igbo pogroms in the North, and oil. The war lasted 30 months. Federal troops blockaded Biafra leading to massive famine. Over 1-3 million died. The war ended Jan 15, 1970 with "No victor, No vanquished". Gowon's 3R: Reconciliation, Reconstruction, Rehabilitation.</p>
+
+    <h2 id="s13">13. Oil Boom & Military Era: 1970 - 1999</h2>
+    <p>Oil was discovered in Oloibiri 1956 but became big after the war. Nigeria joined OPEC 1971. Money flowed in. Murtala Mohammed 1975-76 was killed in a coup but started moving capital to Abuja. Obasanjo handed over to civilians in 1979. Shehu Shagari 1979-83 was overthrown by Buhari. Babangida 1985-93 annulled June 12 1993 election won by MKO Abiola. Abacha 1993-98 was brutal but built infrastructure. Abubakar handed over in 1999.</p>
+
+    <h2 id="s14">14. 4th Republic & Democracy: 1999 - 2026</h2>
+    <p>May 29, 1999: Obasanjo became civilian President. Key events: GSM phones arrived 2001, Debt relief 2005, Yar'Adua 2007-2010, Jonathan 2010-2015, Buhari 2015-2023, Tinubu 2023-present. Challenges: Boko Haram since 2009, banditry, inflation, and youth unemployment. Successes: Nollywood, Afrobeats global stars, Fintech like Flutterwave, and a growing tech hub in Lagos "Yabacon Valley".</p>
+
+    <h2 id="s15">15. Culture, Economy & The Future</h2>
+    <p><b>People:</b> 220+ million people, 250 ethnic groups, 500 languages. <br>
+    <b>Economy:</b> Largest in Africa. Oil 90% of exports, but agriculture, services, and tech are growing. <br>
+    <b>Culture:</b> Jollof rice, Suya, Ankara, Aso Ebi. Festivals: Osun Osogbo, Argungu Fishing, Durbar. <br>
+    <b>Music & Film:</b> Fela Kuti pioneered Afrobeat. Burna Boy, Wizkid, Davido took Afrobeats global. Nollywood is 2nd largest film industry in the world. <br>
+    <b>Future:</b> Nigeria's youth population means huge potential in tech, creativity, and entrepreneurship. "Nigeria will determine the future of Africa."</p>
+    
+    <p style="text-align:center; color:#00ff88; margin-top:30px; font-size:20px;"><b>From Nok to Now - The Giant of Africa Stands 🇳🇬</b></p>
+  </div>
+</div>
+
+<div class="box" id="changeBox" style="display:none;">
+  <h2>Change Password</h2>
+  <input id="oldPass" type="password" placeholder="Old Password">
+  <input id="newPass" type="password" placeholder="New Password">
+  <button onclick="updatePassword()">Update</button>
+  <button onclick="showLogin()">Cancel</button>
+  <p id="msg3" style="color: #ffaa00;"></p>
+</div>
+
+<script>
+let savedPassword = localStorage.getItem("mySitePassword")
+
+window.onload = function() {
+  if(savedPassword === null) {
+    document.getElementById("setupBox").style.display = "block"
+  } else {
+    document.getElementById("loginBox").style.display = "block"
+  }
+}
+
+function setPassword() {
+  let p1 = document.getElementById("newPass1").value
+  let p2 = document.getElementById("newPass2").value
+  if(p1.length < 4) return showMsg("msg1", "Password must be 4+ characters")
+  if(p1 !== p2) return showMsg("msg1", "Passwords do not match")
+  localStorage.setItem("mySitePassword", p1)
+  showMsg("msg1", "Password Saved! Reloading...")
+  setTimeout(() => location.reload(), 1500)
+}
+
+function login() {
+  let inputPass = document.getElementById("loginPass").value
+  if(inputPass === savedPassword) {
+    showScreen("homeBox")
+  } else {
+    showMsg("msg2", "Wrong Password!")
+  }
+}
+
+function logout() {
+  showScreen("loginBox")
+}
+
+function changePassword() {
+  showScreen("changeBox")
+}
+
+function updatePassword() {
+  let oldP = document.getElementById("oldPass").value
+  let newP = document.getElementById("newPass").value
+  if(oldP !== savedPassword) return showMsg("msg3", "Old password is wrong")
+  if(newP.length < 4) return showMsg("msg3", "New password too short")
+  localStorage.setItem("mySitePassword", newP)
+  alert("Password Changed Successfully!")
+  location.reload()
+}
+
+function showScreen(id) {
+  document.getElementById("setupBox").style.display = "none"
+  document.getElementById("loginBox").style.display = "none"
+  document.getElementById("homeBox").style.display = "none"
+  document.getElementById("changeBox").style.display = "none"
+  document.getElementById(id).style.display = "block"
+}
+
+function showLogin() {
+  showScreen("loginBox")
+}
+
+function showMsg(id, text) {
+  document.getElementById(id).innerText = text
+}
+</script>
+
+</body>
+</html>
